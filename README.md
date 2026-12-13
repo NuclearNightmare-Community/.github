@@ -1,2 +1,2 @@
-# .github
-Unofficial Nuclear Nightmare GitHub Community
+# Unofficial Nuclear Nightmare Modding Community
+Welcome to the community for Nuclear Nightmare mods!
