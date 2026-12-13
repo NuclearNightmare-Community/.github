@@ -1,0 +1,23 @@
+name: Request
+description: Something you need this mod or its API to do.
+labels: [request]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to build?
+      description: The mod or feature, and what players would see. This matters more than the API you have in mind.
+    validations:
+      required: true
+  - type: textarea
+    id: gap
+    attributes:
+      label: What's missing today?
+      description: What you tried, and where it falls short.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How you'd like it to work
+      description: Optional. A sketch of the call or setting you'd want.

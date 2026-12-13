@@ -1,0 +1,43 @@
+name: Bug
+description: Something in this mod or its API doesn't work as documented.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did (the call you made, or the steps in the game), what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: The game version and build, and the version of each mod involved.
+      placeholder: "Game V8.3.7 (27332074); Nucleus 0.54.0; my mod 0.1.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where?
+      options:
+        - Title screen or menus
+        - Solo game
+        - Hosting a multiplayer game
+        - Joined someone else's game
+        - Installing or uninstalling
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log or problem report
+      description: >-
+        The relevant lines of UE4SS.log, or the file from Mod Manager's Save problem report (it already hides your
+        user name and other players' names). Drag a file in to attach it.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: A minimal mod or snippet that shows it, if you have one.
