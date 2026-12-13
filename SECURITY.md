@@ -6,6 +6,6 @@ Our mods run code on players' computers, and the installer adds files to the gam
 
 **What counts:** anything that could get an unsigned or altered file installed or run, a way for another player in a lobby to affect your computer through one of our mods, the installer writing outside the game folder, or anything that exposes your personal information.
 
-**Not a security issue:** game bugs, cheats or exploits in the game itself (please report those to the game's developer), and normal bugs in our mods (tell us on [Discord](DISCORD_INVITE)).
+**Not a security issue:** game bugs, cheats or exploits in the game itself (please report those to the game's developer), and normal bugs in our mods (tell us on our Discord).
 
 **What happens next:** we'll get back to you as soon as we can, keep you posted while we work on a fix, and credit you when it ships, unless you'd rather not be named.

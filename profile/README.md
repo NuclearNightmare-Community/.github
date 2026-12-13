@@ -2,11 +2,11 @@
 
 Free, open-source mods for [Nuclear Nightmare](https://store.steampowered.com/app/2909110/), made by players.
 
-**[Install the mods](https://nuclearnightmare-community.github.io/install/)** · **[Browse the mods](https://nuclearnightmare-community.github.io/mods/)** · **[Join us on Discord](DISCORD_INVITE)**
+**[Install the mods](https://nuclearnightmare-community.github.io/install/)** · **[Browse the mods](https://nuclearnightmare-community.github.io/mods/)**
 
 ## Something broke?
 
-Tell us on [Discord](DISCORD_INVITE). In the game's title screen, open **Mod Manager** and choose **Save problem report**, then drag the file it saves to your Desktop into your message.
+Tell us on our Discord: what happened, which map, and whether you were hosting or had joined someone.
 
 ## The mods
 

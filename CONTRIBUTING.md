@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for wanting to help. Players: the easiest way to help is telling us on [Discord](DISCORD_INVITE) when something breaks. This page is for people who write code or make maps.
+Thanks for wanting to help. Players: the easiest way to help is telling us on our Discord when something breaks. This page is for people who write code or make maps.
 
 ## Ground rules
 

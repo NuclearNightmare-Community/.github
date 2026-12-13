@@ -1,8 +1,5 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Playing with the mods? Ask on Discord
-    url: DISCORD_INVITE
-    about: Something broke, or you have a question. In Mod Manager, choose Save problem report and attach the file.
   - name: Report a security problem privately
     url: https://github.com/NuclearNightmare-Community/nucleus/security/advisories/new
     about: For anything that could harm players' computers. Please don't post these publicly.
